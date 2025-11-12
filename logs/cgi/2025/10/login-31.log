@@ -1,0 +1,13 @@
+[2025-10-31 16:32:52]--[src_cgi/login_cgi.c:258]--Accepted a new connection.[2025-10-31 16:32:52]--[src_cgi/login_cgi.c:278]--Read 63 bytes successfully.
+[2025-10-31 16:32:52]--[src_cgi/login_cgi.c:279]--buf = {
+    "user": "testuser_from_cli",
+    "pwd": "mypassword123"
+}
+[2025-10-31 16:32:52]--[src_cgi/login_cgi.c:54]--child1->valuestring = testuser_from_cli
+[2025-10-31 16:32:52]--[src_cgi/login_cgi.c:66]--child1->valuestring = testuser_from_cli
+[2025-10-31 16:32:52]--[src_cgi/login_cgi.c:309]--username = testuser_from_cli, pwd = mypassword123
+[2025-10-31 16:32:52]--[src_cgi/login_cgi.c:101]--mysql_user = yue, mysql_pwd = 123456, mysql_db = yuncunchu
+[2025-10-31 16:32:52]--[src_cgi/login_cgi.c:161]--redis:[ip=127.0.0.1,port=6379]
+[2025-10-31 16:32:52]--[src_cgi/login_cgi.c:185]--tmp = testuser_from_cli675691255783
+[2025-10-31 16:32:52]--[src_cgi/login_cgi.c:201]--base64 = O/0vC9RIGs38fKeO6E+luk04dzxvex16UyNfdz2/0JY=
+[2025-10-31 16:32:52]--[src_cgi/login_cgi.c:319]--Token generated successfully: cafdf9a22cc5d076899c34a67f8eeab0

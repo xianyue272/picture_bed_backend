@@ -1,0 +1,15 @@
+[2025-11-01 09:29:28]--[src_cgi/dealfile_cgi.c:41]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-01 09:29:28]--[src_cgi/dealfile_cgi.c:46]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 09:48:55]--[src_cgi/dealfile_cgi.c:41]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-01 09:48:55]--[src_cgi/dealfile_cgi.c:46]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 10:28:21]--[src_cgi/dealfile_cgi.c:41]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-01 10:28:21]--[src_cgi/dealfile_cgi.c:46]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 10:30:31]--[src_cgi/dealfile_cgi.c:710]--cmd = del
+[2025-11-01 10:30:31]--[src_cgi/dealfile_cgi.c:743]--buf = {"token":"9c5a056b2cefdeb2a86e44d39799d715","user":"闲","md5":"af6feaddb5b20b91cf302dbc94a49300","filename":"屏幕截图 2025-08-31 095942.png"}
+[2025-11-01 10:30:31]--[src_cgi/dealfile_cgi.c:746]--user = 闲, token = 9c5a056b2cefdeb2a86e44d39799d715, md5 = af6feaddb5b20b91cf302dbc94a49300, file_name = 屏幕截图 2025-08-31 095942.png
+[2025-11-01 10:30:31]--[src_cgi/dealfile_cgi.c:372]--del_file 372
+[2025-11-01 10:30:31]--[src_cgi/dealfile_cgi.c:381]--del_file 381 ret2:0
+[2025-11-01 10:30:31]--[src_cgi/dealfile_cgi.c:399]--process_result_one share  = 0
+[2025-11-01 10:30:31]--[src_cgi/dealfile_cgi.c:413]--del_file 413 share:0
+[2025-11-01 10:30:31]--[src_cgi/dealfile_cgi.c:463]--del_file 463 share:0
+[2025-11-01 10:30:31]--[src_cgi/dealfile_cgi.c:468]--del_file 468 ret2:0, tmp:2
+[2025-11-01 10:30:31]--[src_cgi/dealfile_cgi.c:500]--del_file 500, sql_cmd:update user_file_count set count = 1 where user = '闲'
+[2025-11-01 10:30:31]--[src_cgi/dealfile_cgi.c:522]--del_file 522 ret2:0
+[2025-11-01 10:30:31]--[src_cgi/dealfile_cgi.c:535]--del_file 535 sql_cmd:update file_info set count=1 where md5 = 'af6feaddb5b20b91cf302dbc94a49300'

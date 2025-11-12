@@ -1,0 +1,7 @@
+[2025-11-01 09:29:27]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-11-01 09:31:17]--[src_cgi/reg_cgi.c:228]--Read 105 bytes successfully.
+[2025-11-01 09:31:17]--[src_cgi/reg_cgi.c:229]--buf = {"userName":"闲","firstPwd":"123456","nickName":"闲","email":"3133522248@qq.com","phone":"19111111111"}
+[2025-11-01 09:31:17]--[src_cgi/reg_cgi.c:127]--mysql_user = yue, mysql_pwd = 123456, mysql_db = yuncunchu
+[2025-11-01 09:31:17]--[src_cgi/reg_cgi.c:59]--child1->valuestring = 闲
+[2025-11-01 09:31:17]--[src_cgi/reg_cgi.c:140]--user_name = 闲, nick_name = 闲, pwd = 123456, tel = 19111111111, email = 3133522248@qq.com
+[2025-11-01 09:31:17]--[src_cgi/reg_cgi.c:141]--yue 123456 yuncunchu
+[2025-11-01 09:48:55]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-11-01 10:28:21]--[src_cgi/reg_cgi.c:202]--Register CGI started.

@@ -1,0 +1,23 @@
+[2025-11-01 09:29:28]--[src_cgi/sharefiles_cgi.c:41]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-01 09:29:28]--[src_cgi/sharefiles_cgi.c:46]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 09:32:09]--[src_cgi/sharefiles_cgi.c:705]--cmd = normal
+[2025-11-01 09:32:09]--[src_cgi/sharefiles_cgi.c:745]--buf = {"start":0,"count":20}
+[2025-11-01 09:32:09]--[src_cgi/sharefiles_cgi.c:73]--select count from user_file_count where user='xxx_share_xxx_file_xxx_list_xxx_count_xxx' 操作失败
+[2025-11-01 09:32:09]--[src_cgi/sharefiles_cgi.c:85]--line = 0
+[2025-11-01 09:32:09]--[src_cgi/sharefiles_cgi.c:188]--get_share_files_count err
+[2025-11-01 09:32:09]--[src_cgi/sharefiles_cgi.c:346]--{
+	"code":	1,
+	"total":	0,
+	"count":	0
+}
+[2025-11-01 09:33:35]--[src_cgi/sharefiles_cgi.c:705]--cmd = pvdesc
+[2025-11-01 09:33:35]--[src_cgi/sharefiles_cgi.c:745]--buf = {"start":0,"count":10}
+[2025-11-01 09:33:35]--[src_cgi/sharefiles_cgi.c:73]--select count from user_file_count where user='xxx_share_xxx_file_xxx_list_xxx_count_xxx' 操作失败
+[2025-11-01 09:33:35]--[src_cgi/sharefiles_cgi.c:85]--line = 0
+[2025-11-01 09:33:35]--[src_cgi/sharefiles_cgi.c:406]--get_share_files_count err
+[2025-11-01 09:33:35]--[src_cgi/sharefiles_cgi.c:647]--{
+	"code":	1,
+	"total":	0,
+	"count":	0
+}
+[2025-11-01 09:48:55]--[src_cgi/sharefiles_cgi.c:41]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-01 09:48:55]--[src_cgi/sharefiles_cgi.c:46]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 10:28:21]--[src_cgi/sharefiles_cgi.c:41]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-01 10:28:21]--[src_cgi/sharefiles_cgi.c:46]--redis:[ip=127.0.0.1,port=6379]

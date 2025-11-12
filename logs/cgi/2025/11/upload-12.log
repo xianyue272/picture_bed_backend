@@ -1,0 +1,258 @@
+[2025-11-12 10:10:31]--[src_cgi/upload_cgi.c:43]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-12 10:30:15]--[src_cgi/upload_cgi.c:43]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-12 10:33:23]--[src_cgi/upload_cgi.c:43]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-12 10:34:32]--[src_cgi/upload_cgi.c:43]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-12 10:38:04]--[src_cgi/upload_cgi.c:43]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-12 10:46:52]--[src_cgi/upload_cgi.c:43]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-12 14:21:33]--[src_cgi/upload_cgi.c:43]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:915]--CONTENT_LENGTH:4486584
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:931]--开始上传[, 大小：4486584]到本地
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:157]--boundary: [------WebKitFormBoundaryJSfJ9MRP5mt8GioB]
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:172]--file_end:0x7ea09b01d462, p:------WebKitFormBoundaryJSfJ9MRP5mt8GioB
+Content-Disposition: form-data; name="user"
+
+yue
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB
+Content-Disposition: form-data; name="md5"
+
+af6feaddb5b20b91cf302dbc94a49300
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB
+Content-Disposition: form-data; name="size"
+
+4486063
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB--
+
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:176]--2 ->ffffff89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:178]--file_end - file_start:4486063
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:186]--recv_save_file 186
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:190]--filename[34]: [屏幕截图 2025-08-31 095942.png]
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:193]--recv_save_file 193, file_end:oB
+Content-Disposition: form-data; name="user"
+
+yue
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB
+Content-Disposition: form-data; name="md5"
+
+af6feaddb5b20b91cf302dbc94a49300
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB
+Content-Disposition: form-data; name="size"
+
+4486063
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB--
+
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:195]--recv_save_file 195, p3:name="user"
+
+yue
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB
+Content-Disposition: form-data; name="md5"
+
+af6feaddb5b20b91cf302dbc94a49300
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB
+Content-Disposition: form-data; name="size"
+
+4486063
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB--
+
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:197]--recv_save_file 197, p3:
+
+yue
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB
+Content-Disposition: form-data; name="md5"
+
+af6feaddb5b20b91cf302dbc94a49300
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB
+Content-Disposition: form-data; name="size"
+
+4486063
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB--
+
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:207]--user[3]: [yue]
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:212]--recv_save_file 212
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:217]--md5[32]: [af6feaddb5b20b91cf302dbc94a49300]
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:218]--recv_save_file 218, p5:
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB
+Content-Disposition: form-data; name="size"
+
+4486063
+------WebKitFormBoundaryJSfJ9MRP5mt8GioB--
+
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:235]--recv_save_file 235
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:240]--size[7]: [4486063]
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:255]--recv_save_file 255, p6:------WebKitFormBoundaryJSfJ9MRP5mt8GioB--
+
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:257]--recv_save_file 257, p6:--
+
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:260]--recv_save_file 260, buf_end-p6:0 p6:
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:261]--file size[4486063]
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:276]--start open 屏幕截图 2025-08-31 095942.png
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:286]--write 屏幕截图 2025-08-31 095942.png len 4486063
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:940]--yue成功上传[屏幕截图 2025-08-31 095942.png, 大小：4486063, md5码：af6feaddb5b20b91cf302dbc94a49300]到本地
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:638]--fdfs_upload_file /srv/yuncunchu/conf/client.conf 屏幕截图 2025-08-31 095942.png
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:668]--get [group1/M00/00/00/rBRFLGkUJ9WABKn4AERzr6XPNEU892.png] succ!
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:778]--file url is: http://172.20.69.44:8080/group1/M00/00/00/rBRFLGkUJ9WABKn4AERzr6XPNEU892.png
+[2025-11-12 14:23:17]--[src_cgi/upload_cgi.c:832]--insert into file_info (md5, file_id, url, size, type, count) values ('af6feaddb5b20b91cf302dbc94a49300', 'group1/M00/00/00/rBRFLGkUJ9WABKn4AERzr6XPNEU892.png', 'http://172.20.69.44:8080/group1/M00/00/00/rBRFLGkUJ9WABKn4AERzr6XPNEU892.png', '4486063', 'png', 1) 文件信息插入成功
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:915]--CONTENT_LENGTH:22935
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:931]--开始上传[, 大小：22935]到本地
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:157]--boundary: [------WebKitFormBoundary5gs11c9BLQvN5c8P]
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:172]--file_end:0x64d8122de873, p:------WebKitFormBoundary5gs11c9BLQvN5c8P
+Content-Disposition: form-data; name="user"
+
+yue
+------WebKitFormBoundary5gs11c9BLQvN5c8P
+Content-Disposition: form-data; name="md5"
+
+581b5ecd3b13333de55c77d9fbcad953
+------WebKitFormBoundary5gs11c9BLQvN5c8P
+Content-Disposition: form-data; name="size"
+
+22416
+------WebKitFormBoundary5gs11c9BLQvN5c8P--
+
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:176]--2 ->ffffff89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:178]--file_end - file_start:22416
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:186]--recv_save_file 186
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:190]--filename[34]: [屏幕截图 2025-11-09 202027.png]
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:193]--recv_save_file 193, file_end:8P
+Content-Disposition: form-data; name="user"
+
+yue
+------WebKitFormBoundary5gs11c9BLQvN5c8P
+Content-Disposition: form-data; name="md5"
+
+581b5ecd3b13333de55c77d9fbcad953
+------WebKitFormBoundary5gs11c9BLQvN5c8P
+Content-Disposition: form-data; name="size"
+
+22416
+------WebKitFormBoundary5gs11c9BLQvN5c8P--
+
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:195]--recv_save_file 195, p3:name="user"
+
+yue
+------WebKitFormBoundary5gs11c9BLQvN5c8P
+Content-Disposition: form-data; name="md5"
+
+581b5ecd3b13333de55c77d9fbcad953
+------WebKitFormBoundary5gs11c9BLQvN5c8P
+Content-Disposition: form-data; name="size"
+
+22416
+------WebKitFormBoundary5gs11c9BLQvN5c8P--
+
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:197]--recv_save_file 197, p3:
+
+yue
+------WebKitFormBoundary5gs11c9BLQvN5c8P
+Content-Disposition: form-data; name="md5"
+
+581b5ecd3b13333de55c77d9fbcad953
+------WebKitFormBoundary5gs11c9BLQvN5c8P
+Content-Disposition: form-data; name="size"
+
+22416
+------WebKitFormBoundary5gs11c9BLQvN5c8P--
+
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:207]--user[3]: [yue]
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:212]--recv_save_file 212
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:217]--md5[32]: [581b5ecd3b13333de55c77d9fbcad953]
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:218]--recv_save_file 218, p5:
+------WebKitFormBoundary5gs11c9BLQvN5c8P
+Content-Disposition: form-data; name="size"
+
+22416
+------WebKitFormBoundary5gs11c9BLQvN5c8P--
+
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:235]--recv_save_file 235
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:240]--size[5]: [22416]
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:255]--recv_save_file 255, p6:------WebKitFormBoundary5gs11c9BLQvN5c8P--
+
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:257]--recv_save_file 257, p6:--
+
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:260]--recv_save_file 260, buf_end-p6:0 p6:
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:261]--file size[22416]
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:276]--start open 屏幕截图 2025-11-09 202027.png
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:286]--write 屏幕截图 2025-11-09 202027.png len 22416
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:940]--yue成功上传[屏幕截图 2025-11-09 202027.png, 大小：22416, md5码：581b5ecd3b13333de55c77d9fbcad953]到本地
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:638]--fdfs_upload_file /srv/yuncunchu/conf/client.conf 屏幕截图 2025-11-09 202027.png
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:668]--get [group1/M00/00/00/rBRFLGkUKA2AJodqAABXkOPQd_E637.png] succ!
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:778]--file url is: http://172.20.69.44:8080/group1/M00/00/00/rBRFLGkUKA2AJodqAABXkOPQd_E637.png
+[2025-11-12 14:24:13]--[src_cgi/upload_cgi.c:832]--insert into file_info (md5, file_id, url, size, type, count) values ('581b5ecd3b13333de55c77d9fbcad953', 'group1/M00/00/00/rBRFLGkUKA2AJodqAABXkOPQd_E637.png', 'http://172.20.69.44:8080/group1/M00/00/00/rBRFLGkUKA2AJodqAABXkOPQd_E637.png', '22416', 'png', 1) 文件信息插入成功
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:915]--CONTENT_LENGTH:22935
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:931]--开始上传[, 大小：22935]到本地
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:157]--boundary: [------WebKitFormBoundaryGDJNjO53TVRNXHhh]
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:172]--file_end:0x64d8122de873, p:------WebKitFormBoundaryGDJNjO53TVRNXHhh
+Content-Disposition: form-data; name="user"
+
+yue
+------WebKitFormBoundaryGDJNjO53TVRNXHhh
+Content-Disposition: form-data; name="md5"
+
+581b5ecd3b13333de55c77d9fbcad953
+------WebKitFormBoundaryGDJNjO53TVRNXHhh
+Content-Disposition: form-data; name="size"
+
+22416
+------WebKitFormBoundaryGDJNjO53TVRNXHhh--
+
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:176]--2 ->ffffff89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:178]--file_end - file_start:22416
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:186]--recv_save_file 186
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:190]--filename[34]: [屏幕截图 2025-11-09 202027.png]
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:193]--recv_save_file 193, file_end:hh
+Content-Disposition: form-data; name="user"
+
+yue
+------WebKitFormBoundaryGDJNjO53TVRNXHhh
+Content-Disposition: form-data; name="md5"
+
+581b5ecd3b13333de55c77d9fbcad953
+------WebKitFormBoundaryGDJNjO53TVRNXHhh
+Content-Disposition: form-data; name="size"
+
+22416
+------WebKitFormBoundaryGDJNjO53TVRNXHhh--
+
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:195]--recv_save_file 195, p3:name="user"
+
+yue
+------WebKitFormBoundaryGDJNjO53TVRNXHhh
+Content-Disposition: form-data; name="md5"
+
+581b5ecd3b13333de55c77d9fbcad953
+------WebKitFormBoundaryGDJNjO53TVRNXHhh
+Content-Disposition: form-data; name="size"
+
+22416
+------WebKitFormBoundaryGDJNjO53TVRNXHhh--
+
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:197]--recv_save_file 197, p3:
+
+yue
+------WebKitFormBoundaryGDJNjO53TVRNXHhh
+Content-Disposition: form-data; name="md5"
+
+581b5ecd3b13333de55c77d9fbcad953
+------WebKitFormBoundaryGDJNjO53TVRNXHhh
+Content-Disposition: form-data; name="size"
+
+22416
+------WebKitFormBoundaryGDJNjO53TVRNXHhh--
+
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:207]--user[3]: [yue]
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:212]--recv_save_file 212
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:217]--md5[32]: [581b5ecd3b13333de55c77d9fbcad953]
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:218]--recv_save_file 218, p5:
+------WebKitFormBoundaryGDJNjO53TVRNXHhh
+Content-Disposition: form-data; name="size"
+
+22416
+------WebKitFormBoundaryGDJNjO53TVRNXHhh--
+
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:235]--recv_save_file 235
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:240]--size[5]: [22416]
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:255]--recv_save_file 255, p6:------WebKitFormBoundaryGDJNjO53TVRNXHhh--
+
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:257]--recv_save_file 257, p6:--
+
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:260]--recv_save_file 260, buf_end-p6:0 p6:
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:261]--file size[22416]
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:276]--start open 屏幕截图 2025-11-09 202027.png
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:286]--write 屏幕截图 2025-11-09 202027.png len 22416
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:940]--yue成功上传[屏幕截图 2025-11-09 202027.png, 大小：22416, md5码：581b5ecd3b13333de55c77d9fbcad953]到本地
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:638]--fdfs_upload_file /srv/yuncunchu/conf/client.conf 屏幕截图 2025-11-09 202027.png
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:668]--get [group1/M00/00/00/rBRFLGkUKD-APjjVAABXkOPQd_E295.png] succ!
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:778]--file url is: http://172.20.69.44:8080/group1/M00/00/00/rBRFLGkUKD-APjjVAABXkOPQd_E295.png
+[2025-11-12 14:25:03]--[src_cgi/upload_cgi.c:832]--insert into file_info (md5, file_id, url, size, type, count) values ('581b5ecd3b13333de55c77d9fbcad953', 'group1/M00/00/00/rBRFLGkUKD-APjjVAABXkOPQd_E295.png', 'http://172.20.69.44:8080/group1/M00/00/00/rBRFLGkUKD-APjjVAABXkOPQd_E295.png', '22416', 'png', 1) 文件信息插入成功

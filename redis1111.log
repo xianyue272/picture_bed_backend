@@ -1,0 +1,40 @@
+3658:C 23 Oct 2025 16:06:59.308 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+3659:C 23 Oct 2025 16:06:59.309 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+3659:C 23 Oct 2025 16:06:59.309 * Redis version=255.255.255, bits=64, commit=e8726d18, modified=0, pid=3659, just started
+3659:C 23 Oct 2025 16:06:59.309 * Configuration loaded
+3659:M 23 Oct 2025 16:06:59.310 * monotonic clock: POSIX clock_gettime
+3659:M 23 Oct 2025 16:06:59.312 * Running mode=standalone, port=6379.
+3659:M 23 Oct 2025 16:06:59.315 * Server initialized
+3659:M 23 Oct 2025 16:06:59.315 * Ready to accept connections tcp
+34604:C 23 Oct 2025 20:25:36.148 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+34605:C 23 Oct 2025 20:25:36.150 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+34605:C 23 Oct 2025 20:25:36.150 * Redis version=255.255.255, bits=64, commit=e8726d18, modified=0, pid=34605, just started
+34605:C 23 Oct 2025 20:25:36.150 * Configuration loaded
+34605:M 23 Oct 2025 20:25:36.153 * monotonic clock: POSIX clock_gettime
+34605:M 23 Oct 2025 20:25:36.164 * Running mode=standalone, port=6379.
+34605:M 23 Oct 2025 20:25:36.166 * Server initialized
+34605:M 23 Oct 2025 20:25:36.167 * Ready to accept connections tcp
+34833:C 23 Oct 2025 20:46:24.618 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+34834:C 23 Oct 2025 20:46:24.619 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+34834:C 23 Oct 2025 20:46:24.619 * Redis version=255.255.255, bits=64, commit=e8726d18, modified=0, pid=34834, just started
+34834:C 23 Oct 2025 20:46:24.619 * Configuration loaded
+34834:M 23 Oct 2025 20:46:24.620 * monotonic clock: POSIX clock_gettime
+34834:M 23 Oct 2025 20:46:24.621 * Running mode=standalone, port=6379.
+34834:M 23 Oct 2025 20:46:24.623 * Server initialized
+34834:M 23 Oct 2025 20:46:24.623 * Ready to accept connections tcp
+35223:C 23 Oct 2025 21:16:27.773 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+35224:C 23 Oct 2025 21:16:27.773 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+35224:C 23 Oct 2025 21:16:27.773 * Redis version=255.255.255, bits=64, commit=e8726d18, modified=0, pid=35224, just started
+35224:C 23 Oct 2025 21:16:27.773 * Configuration loaded
+35224:M 23 Oct 2025 21:16:27.774 * monotonic clock: POSIX clock_gettime
+35224:M 23 Oct 2025 21:16:27.775 * Running mode=standalone, port=6379.
+35224:M 23 Oct 2025 21:16:27.776 * Server initialized
+35224:M 23 Oct 2025 21:16:27.776 * Ready to accept connections tcp
+35704:C 23 Oct 2025 21:59:14.934 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+35705:C 23 Oct 2025 21:59:14.935 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+35705:C 23 Oct 2025 21:59:14.935 * Redis version=255.255.255, bits=64, commit=e8726d18, modified=0, pid=35705, just started
+35705:C 23 Oct 2025 21:59:14.935 * Configuration loaded
+35705:M 23 Oct 2025 21:59:14.936 * monotonic clock: POSIX clock_gettime
+35705:M 23 Oct 2025 21:59:14.939 * Running mode=standalone, port=6379.
+35705:M 23 Oct 2025 21:59:14.940 * Server initialized
+35705:M 23 Oct 2025 21:59:14.940 * Ready to accept connections tcp

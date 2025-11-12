@@ -1,0 +1,14 @@
+[2025-11-12 14:22:39]--[src_cgi/login_cgi.c:258]--Accepted a new connection.[2025-11-12 14:22:39]--[src_cgi/login_cgi.c:278]--Read 26 bytes successfully.
+[2025-11-12 14:22:39]--[src_cgi/login_cgi.c:279]--buf = {"user":"yue","pwd":"123"}
+[2025-11-12 14:22:39]--[src_cgi/login_cgi.c:54]--child1->valuestring = yue
+[2025-11-12 14:22:39]--[src_cgi/login_cgi.c:66]--child1->valuestring = yue
+[2025-11-12 14:22:39]--[src_cgi/login_cgi.c:309]--username = yue, pwd = 123
+[2025-11-12 14:22:39]--[src_cgi/login_cgi.c:101]--mysql_user = yue, mysql_pwd = 123456, mysql_db = yuncunchu
+[2025-11-12 14:22:39]--[src_cgi/login_cgi.c:331]--Login failed for user yue (wrong username or password)
+[2025-11-12 14:22:45]--[src_cgi/login_cgi.c:258]--Accepted a new connection.[2025-11-12 14:22:45]--[src_cgi/login_cgi.c:278]--Read 29 bytes successfully.
+[2025-11-12 14:22:45]--[src_cgi/login_cgi.c:279]--buf = {"user":"yue","pwd":"123456"}
+[2025-11-12 14:22:45]--[src_cgi/login_cgi.c:54]--child1->valuestring = yue
+[2025-11-12 14:22:45]--[src_cgi/login_cgi.c:66]--child1->valuestring = yue
+[2025-11-12 14:22:45]--[src_cgi/login_cgi.c:309]--username = yue, pwd = 123456
+[2025-11-12 14:22:45]--[src_cgi/login_cgi.c:101]--mysql_user = yue, mysql_pwd = 123456, mysql_db = yuncunchu
+[2025-11-12 14:22:45]--[src_cgi/login_cgi.c:331]--Login failed for user yue (wrong username or password)

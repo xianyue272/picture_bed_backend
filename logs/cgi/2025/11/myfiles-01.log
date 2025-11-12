@@ -1,0 +1,231 @@
+[2025-11-01 09:29:28]--[src_cgi/myfiles_cgi.c:39]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-01 09:29:28]--[src_cgi/myfiles_cgi.c:44]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 09:32:04]--[src_cgi/myfiles_cgi.c:505]--cmd = normal
+[2025-11-01 09:32:04]--[src_cgi/myfiles_cgi.c:538]--buf = {"token":"1abbf2f1bfcdd354478cc23b34e5fe33","user":"闲","count":20,"start":0}
+[2025-11-01 09:32:04]--[src_cgi/myfiles_cgi.c:252]--count:0
+[2025-11-01 09:32:04]--[src_cgi/myfiles_cgi.c:569]--user = 闲, token = 1abbf2f1bfcdd354478cc23b34e5fe33, start = 0, count = 20
+[2025-11-01 09:32:04]--[src_cgi/myfiles_cgi.c:150]--select count from user_file_count where user='闲' 操作失败
+[2025-11-01 09:32:04]--[src_cgi/myfiles_cgi.c:162]--ret = 1, line = 0
+[2025-11-01 09:32:04]--[src_cgi/myfiles_cgi.c:285]--get_user_files_count err
+[2025-11-01 09:32:04]--[src_cgi/myfiles_cgi.c:458]--{
+	"code":	1,
+	"count":	0,
+	"total":	0
+}
+[2025-11-01 09:32:12]--[src_cgi/myfiles_cgi.c:505]--cmd = normal
+[2025-11-01 09:32:12]--[src_cgi/myfiles_cgi.c:538]--buf = {"token":"1abbf2f1bfcdd354478cc23b34e5fe33","user":"闲","count":20,"start":0}
+[2025-11-01 09:32:12]--[src_cgi/myfiles_cgi.c:252]--count:0
+[2025-11-01 09:32:12]--[src_cgi/myfiles_cgi.c:569]--user = 闲, token = 1abbf2f1bfcdd354478cc23b34e5fe33, start = 0, count = 20
+[2025-11-01 09:32:12]--[src_cgi/myfiles_cgi.c:150]--select count from user_file_count where user='闲' 操作失败
+[2025-11-01 09:32:12]--[src_cgi/myfiles_cgi.c:162]--ret = 1, line = 0
+[2025-11-01 09:32:12]--[src_cgi/myfiles_cgi.c:285]--get_user_files_count err
+[2025-11-01 09:32:12]--[src_cgi/myfiles_cgi.c:458]--{
+	"code":	1,
+	"count":	0,
+	"total":	0
+}
+[2025-11-01 09:32:22]--[src_cgi/myfiles_cgi.c:505]--cmd = normal
+[2025-11-01 09:32:22]--[src_cgi/myfiles_cgi.c:538]--buf = {"token":"1abbf2f1bfcdd354478cc23b34e5fe33","user":"闲","count":20,"start":0}
+[2025-11-01 09:32:22]--[src_cgi/myfiles_cgi.c:252]--count:0
+[2025-11-01 09:32:22]--[src_cgi/myfiles_cgi.c:569]--user = 闲, token = 1abbf2f1bfcdd354478cc23b34e5fe33, start = 0, count = 20
+[2025-11-01 09:32:22]--[src_cgi/myfiles_cgi.c:162]--ret = 0, line = 1
+[2025-11-01 09:32:22]--[src_cgi/myfiles_cgi.c:317]--select user_file_list.*, file_info.url, file_info.size, file_info.type from file_info, user_file_list where user = '闲' and file_info.md5 = user_file_list.md5 limit 0, 20 在操作
+[2025-11-01 09:32:22]--[src_cgi/myfiles_cgi.c:337]--mysql_num_rows(res_set) = 1
+[2025-11-01 09:32:22]--[src_cgi/myfiles_cgi.c:458]--{
+	"files":	[{
+			"user":	"闲",
+			"md5":	"af6feaddb5b20b91cf302dbc94a49300",
+			"create_time":	"2025-11-01 09:32:22",
+			"file_name":	"屏幕截图 2025-08-31 095942.png",
+			"share_status":	0,
+			"pv":	0,
+			"url":	"http://172.20.69.44:8081/group1/M00/00/00/rBRFLGkFYyaAThrSAERzr6XPNEU123.png",
+			"size":	4486063,
+			"type":	"png"
+		}],
+	"code":	0,
+	"count":	1,
+	"total":	1
+}
+[2025-11-01 09:35:10]--[src_cgi/myfiles_cgi.c:505]--cmd = normal
+[2025-11-01 09:35:10]--[src_cgi/myfiles_cgi.c:538]--buf = {"token":"f52cfd6e516c11f63f715ba0a98c3c34","user":"闲","count":20,"start":0}
+[2025-11-01 09:35:10]--[src_cgi/myfiles_cgi.c:252]--count:0
+[2025-11-01 09:35:10]--[src_cgi/myfiles_cgi.c:569]--user = 闲, token = f52cfd6e516c11f63f715ba0a98c3c34, start = 0, count = 20
+[2025-11-01 09:35:10]--[src_cgi/myfiles_cgi.c:162]--ret = 0, line = 1
+[2025-11-01 09:35:10]--[src_cgi/myfiles_cgi.c:317]--select user_file_list.*, file_info.url, file_info.size, file_info.type from file_info, user_file_list where user = '闲' and file_info.md5 = user_file_list.md5 limit 0, 20 在操作
+[2025-11-01 09:35:10]--[src_cgi/myfiles_cgi.c:337]--mysql_num_rows(res_set) = 1
+[2025-11-01 09:35:10]--[src_cgi/myfiles_cgi.c:458]--{
+	"files":	[{
+			"user":	"闲",
+			"md5":	"af6feaddb5b20b91cf302dbc94a49300",
+			"create_time":	"2025-11-01 09:32:22",
+			"file_name":	"屏幕截图 2025-08-31 095942.png",
+			"share_status":	0,
+			"pv":	0,
+			"url":	"http://172.20.69.44:8081/group1/M00/00/00/rBRFLGkFYyaAThrSAERzr6XPNEU123.png",
+			"size":	4486063,
+			"type":	"png"
+		}],
+	"code":	0,
+	"count":	1,
+	"total":	1
+}
+[2025-11-01 09:37:12]--[src_cgi/myfiles_cgi.c:505]--cmd = normal
+[2025-11-01 09:37:12]--[src_cgi/myfiles_cgi.c:538]--buf = {"token":"9f3f1beebb37e5f1a7c7e12d4ec7d376","user":"闲","count":20,"start":0}
+[2025-11-01 09:37:12]--[src_cgi/myfiles_cgi.c:252]--count:0
+[2025-11-01 09:37:12]--[src_cgi/myfiles_cgi.c:569]--user = 闲, token = 9f3f1beebb37e5f1a7c7e12d4ec7d376, start = 0, count = 20
+[2025-11-01 09:37:12]--[src_cgi/myfiles_cgi.c:162]--ret = 0, line = 1
+[2025-11-01 09:37:12]--[src_cgi/myfiles_cgi.c:317]--select user_file_list.*, file_info.url, file_info.size, file_info.type from file_info, user_file_list where user = '闲' and file_info.md5 = user_file_list.md5 limit 0, 20 在操作
+[2025-11-01 09:37:12]--[src_cgi/myfiles_cgi.c:337]--mysql_num_rows(res_set) = 1
+[2025-11-01 09:37:12]--[src_cgi/myfiles_cgi.c:458]--{
+	"files":	[{
+			"user":	"闲",
+			"md5":	"af6feaddb5b20b91cf302dbc94a49300",
+			"create_time":	"2025-11-01 09:32:22",
+			"file_name":	"屏幕截图 2025-08-31 095942.png",
+			"share_status":	0,
+			"pv":	0,
+			"url":	"http://172.20.69.44:8081/group1/M00/00/00/rBRFLGkFYyaAThrSAERzr6XPNEU123.png",
+			"size":	4486063,
+			"type":	"png"
+		}],
+	"code":	0,
+	"count":	1,
+	"total":	1
+}
+[2025-11-01 09:48:55]--[src_cgi/myfiles_cgi.c:39]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-01 09:48:55]--[src_cgi/myfiles_cgi.c:44]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 09:49:27]--[src_cgi/myfiles_cgi.c:505]--cmd = normal
+[2025-11-01 09:49:27]--[src_cgi/myfiles_cgi.c:538]--buf = {"token":"e6aa1dfc5af099d1c2b55e137f6a1914","user":"闲","count":20,"start":0}
+[2025-11-01 09:49:27]--[src_cgi/myfiles_cgi.c:252]--count:0
+[2025-11-01 09:49:27]--[src_cgi/myfiles_cgi.c:569]--user = 闲, token = e6aa1dfc5af099d1c2b55e137f6a1914, start = 0, count = 20
+[2025-11-01 09:49:27]--[src_cgi/myfiles_cgi.c:162]--ret = 0, line = 1
+[2025-11-01 09:49:27]--[src_cgi/myfiles_cgi.c:317]--select user_file_list.*, file_info.url, file_info.size, file_info.type from file_info, user_file_list where user = '闲' and file_info.md5 = user_file_list.md5 limit 0, 20 在操作
+[2025-11-01 09:49:27]--[src_cgi/myfiles_cgi.c:337]--mysql_num_rows(res_set) = 1
+[2025-11-01 09:49:27]--[src_cgi/myfiles_cgi.c:458]--{
+	"files":	[{
+			"user":	"闲",
+			"md5":	"af6feaddb5b20b91cf302dbc94a49300",
+			"create_time":	"2025-11-01 09:32:22",
+			"file_name":	"屏幕截图 2025-08-31 095942.png",
+			"share_status":	0,
+			"pv":	0,
+			"url":	"http://172.20.69.44:8081/group1/M00/00/00/rBRFLGkFYyaAThrSAERzr6XPNEU123.png",
+			"size":	4486063,
+			"type":	"png"
+		}],
+	"code":	0,
+	"count":	1,
+	"total":	1
+}
+[2025-11-01 10:28:21]--[src_cgi/myfiles_cgi.c:39]--mysql:[user=yue,pwd=123456,database=yuncunchu][2025-11-01 10:28:21]--[src_cgi/myfiles_cgi.c:44]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 10:29:04]--[src_cgi/myfiles_cgi.c:505]--cmd = normal
+[2025-11-01 10:29:04]--[src_cgi/myfiles_cgi.c:538]--buf = {"token":"fd1d728daba266d0d1bdbfcb85b2243a","user":"闲","count":20,"start":0}
+[2025-11-01 10:29:04]--[src_cgi/myfiles_cgi.c:252]--count:0
+[2025-11-01 10:29:04]--[src_cgi/myfiles_cgi.c:569]--user = 闲, token = fd1d728daba266d0d1bdbfcb85b2243a, start = 0, count = 20
+[2025-11-01 10:29:04]--[src_cgi/myfiles_cgi.c:162]--ret = 0, line = 1
+[2025-11-01 10:29:04]--[src_cgi/myfiles_cgi.c:317]--select user_file_list.*, file_info.url, file_info.size, file_info.type from file_info, user_file_list where user = '闲' and file_info.md5 = user_file_list.md5 limit 0, 20 在操作
+[2025-11-01 10:29:04]--[src_cgi/myfiles_cgi.c:337]--mysql_num_rows(res_set) = 1
+[2025-11-01 10:29:04]--[src_cgi/myfiles_cgi.c:458]--{
+	"files":	[{
+			"user":	"闲",
+			"md5":	"af6feaddb5b20b91cf302dbc94a49300",
+			"create_time":	"2025-11-01 09:32:22",
+			"file_name":	"屏幕截图 2025-08-31 095942.png",
+			"share_status":	0,
+			"pv":	0,
+			"url":	"http://172.20.69.44:8081/group1/M00/00/00/rBRFLGkFYyaAThrSAERzr6XPNEU123.png",
+			"size":	4486063,
+			"type":	"png"
+		}],
+	"code":	0,
+	"count":	1,
+	"total":	1
+}
+[2025-11-01 10:29:09]--[src_cgi/myfiles_cgi.c:505]--cmd = normal
+[2025-11-01 10:29:09]--[src_cgi/myfiles_cgi.c:538]--buf = {"token":"fd1d728daba266d0d1bdbfcb85b2243a","user":"闲","count":20,"start":0}
+[2025-11-01 10:29:09]--[src_cgi/myfiles_cgi.c:252]--count:0
+[2025-11-01 10:29:09]--[src_cgi/myfiles_cgi.c:569]--user = 闲, token = fd1d728daba266d0d1bdbfcb85b2243a, start = 0, count = 20
+[2025-11-01 10:29:09]--[src_cgi/myfiles_cgi.c:162]--ret = 0, line = 2
+[2025-11-01 10:29:09]--[src_cgi/myfiles_cgi.c:317]--select user_file_list.*, file_info.url, file_info.size, file_info.type from file_info, user_file_list where user = '闲' and file_info.md5 = user_file_list.md5 limit 0, 20 在操作
+[2025-11-01 10:29:09]--[src_cgi/myfiles_cgi.c:337]--mysql_num_rows(res_set) = 2
+[2025-11-01 10:29:09]--[src_cgi/myfiles_cgi.c:458]--{
+	"files":	[{
+			"user":	"闲",
+			"md5":	"af6feaddb5b20b91cf302dbc94a49300",
+			"create_time":	"2025-11-01 09:32:22",
+			"file_name":	"屏幕截图 2025-08-31 095942.png",
+			"share_status":	0,
+			"pv":	0,
+			"url":	"http://172.20.69.44:8081/group1/M00/00/00/rBRFLGkFYyaAThrSAERzr6XPNEU123.png",
+			"size":	4486063,
+			"type":	"png"
+		}, {
+			"user":	"闲",
+			"md5":	"1cfcb956ca8b2bde0651ac2d55f21d7f",
+			"create_time":	"2025-11-01 10:29:09",
+			"file_name":	"屏幕截图 2025-11-01 095047.png",
+			"share_status":	0,
+			"pv":	0,
+			"url":	"http://172.20.69.44:8080/group1/M00/00/00/rBRFLGkFcHWAJeg-AAOOhSGhtU0422.png",
+			"size":	233093,
+			"type":	"png"
+		}],
+	"code":	0,
+	"count":	2,
+	"total":	2
+}
+[2025-11-01 10:29:57]--[src_cgi/myfiles_cgi.c:505]--cmd = normal
+[2025-11-01 10:29:57]--[src_cgi/myfiles_cgi.c:538]--buf = {"token":"9c5a056b2cefdeb2a86e44d39799d715","user":"闲","count":20,"start":0}
+[2025-11-01 10:29:57]--[src_cgi/myfiles_cgi.c:252]--count:0
+[2025-11-01 10:29:57]--[src_cgi/myfiles_cgi.c:569]--user = 闲, token = 9c5a056b2cefdeb2a86e44d39799d715, start = 0, count = 20
+[2025-11-01 10:29:57]--[src_cgi/myfiles_cgi.c:162]--ret = 0, line = 2
+[2025-11-01 10:29:57]--[src_cgi/myfiles_cgi.c:317]--select user_file_list.*, file_info.url, file_info.size, file_info.type from file_info, user_file_list where user = '闲' and file_info.md5 = user_file_list.md5 limit 0, 20 在操作
+[2025-11-01 10:29:57]--[src_cgi/myfiles_cgi.c:337]--mysql_num_rows(res_set) = 2
+[2025-11-01 10:29:57]--[src_cgi/myfiles_cgi.c:458]--{
+	"files":	[{
+			"user":	"闲",
+			"md5":	"af6feaddb5b20b91cf302dbc94a49300",
+			"create_time":	"2025-11-01 09:32:22",
+			"file_name":	"屏幕截图 2025-08-31 095942.png",
+			"share_status":	0,
+			"pv":	0,
+			"url":	"http://172.20.69.44:8081/group1/M00/00/00/rBRFLGkFYyaAThrSAERzr6XPNEU123.png",
+			"size":	4486063,
+			"type":	"png"
+		}, {
+			"user":	"闲",
+			"md5":	"1cfcb956ca8b2bde0651ac2d55f21d7f",
+			"create_time":	"2025-11-01 10:29:09",
+			"file_name":	"屏幕截图 2025-11-01 095047.png",
+			"share_status":	0,
+			"pv":	0,
+			"url":	"http://172.20.69.44:8080/group1/M00/00/00/rBRFLGkFcHWAJeg-AAOOhSGhtU0422.png",
+			"size":	233093,
+			"type":	"png"
+		}],
+	"code":	0,
+	"count":	2,
+	"total":	2
+}
+[2025-11-01 10:30:31]--[src_cgi/myfiles_cgi.c:505]--cmd = normal
+[2025-11-01 10:30:31]--[src_cgi/myfiles_cgi.c:538]--buf = {"token":"9c5a056b2cefdeb2a86e44d39799d715","user":"闲","count":20,"start":0}
+[2025-11-01 10:30:31]--[src_cgi/myfiles_cgi.c:252]--count:0
+[2025-11-01 10:30:31]--[src_cgi/myfiles_cgi.c:569]--user = 闲, token = 9c5a056b2cefdeb2a86e44d39799d715, start = 0, count = 20
+[2025-11-01 10:30:31]--[src_cgi/myfiles_cgi.c:162]--ret = 0, line = 1
+[2025-11-01 10:30:31]--[src_cgi/myfiles_cgi.c:317]--select user_file_list.*, file_info.url, file_info.size, file_info.type from file_info, user_file_list where user = '闲' and file_info.md5 = user_file_list.md5 limit 0, 20 在操作
+[2025-11-01 10:30:31]--[src_cgi/myfiles_cgi.c:337]--mysql_num_rows(res_set) = 1
+[2025-11-01 10:30:31]--[src_cgi/myfiles_cgi.c:458]--{
+	"files":	[{
+			"user":	"闲",
+			"md5":	"1cfcb956ca8b2bde0651ac2d55f21d7f",
+			"create_time":	"2025-11-01 10:29:09",
+			"file_name":	"屏幕截图 2025-11-01 095047.png",
+			"share_status":	0,
+			"pv":	0,
+			"url":	"http://172.20.69.44:8080/group1/M00/00/00/rBRFLGkFcHWAJeg-AAOOhSGhtU0422.png",
+			"size":	233093,
+			"type":	"png"
+		}],
+	"code":	0,
+	"count":	1,
+	"total":	1
+}

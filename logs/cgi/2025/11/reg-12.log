@@ -1,0 +1,6 @@
+[2025-11-12 10:10:31]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-11-12 10:30:15]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-11-12 10:33:23]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-11-12 10:34:32]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-11-12 10:38:04]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-11-12 10:46:52]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-11-12 14:21:33]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-11-12 14:23:09]--[src_cgi/reg_cgi.c:228]--Read 102 bytes successfully.
+[2025-11-12 14:23:09]--[src_cgi/reg_cgi.c:229]--buf = {"userName":"yue","firstPwd":"123","nickName":"yue","email":"3133522248@qq.com","phone":"13111111111"}
+[2025-11-12 14:23:09]--[src_cgi/reg_cgi.c:127]--mysql_user = yue, mysql_pwd = 123456, mysql_db = yuncunchu
+[2025-11-12 14:23:09]--[src_cgi/reg_cgi.c:59]--child1->valuestring = yue
+[2025-11-12 14:23:09]--[src_cgi/reg_cgi.c:140]--user_name = yue, nick_name = yue, pwd = 123, tel = 13111111111, email = 3133522248@qq.com
+[2025-11-12 14:23:09]--[src_cgi/reg_cgi.c:141]--yue 123456 yuncunchu

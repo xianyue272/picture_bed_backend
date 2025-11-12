@@ -1,0 +1,60 @@
+[2025-11-01 09:31:48]--[src_cgi/login_cgi.c:258]--Accepted a new connection.[2025-11-01 09:31:48]--[src_cgi/login_cgi.c:278]--Read 29 bytes successfully.
+[2025-11-01 09:31:48]--[src_cgi/login_cgi.c:279]--buf = {"user":"闲","pwd":"123456"}
+[2025-11-01 09:31:48]--[src_cgi/login_cgi.c:54]--child1->valuestring = 闲
+[2025-11-01 09:31:48]--[src_cgi/login_cgi.c:66]--child1->valuestring = 闲
+[2025-11-01 09:31:48]--[src_cgi/login_cgi.c:309]--username = 闲, pwd = 123456
+[2025-11-01 09:31:48]--[src_cgi/login_cgi.c:101]--mysql_user = yue, mysql_pwd = 123456, mysql_db = yuncunchu
+[2025-11-01 09:31:48]--[src_cgi/login_cgi.c:161]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 09:31:48]--[src_cgi/login_cgi.c:185]--tmp = 闲664345201854
+[2025-11-01 09:31:48]--[src_cgi/login_cgi.c:201]--base64 = /YI6zyv3bZWgm7l6aA35Sw==
+[2025-11-01 09:31:48]--[src_cgi/login_cgi.c:319]--Token generated successfully: 1abbf2f1bfcdd354478cc23b34e5fe33
+[2025-11-01 09:35:05]--[src_cgi/login_cgi.c:258]--Accepted a new connection.[2025-11-01 09:35:05]--[src_cgi/login_cgi.c:278]--Read 29 bytes successfully.
+[2025-11-01 09:35:05]--[src_cgi/login_cgi.c:279]--buf = {"user":"闲","pwd":"123456"}
+[2025-11-01 09:35:05]--[src_cgi/login_cgi.c:54]--child1->valuestring = 闲
+[2025-11-01 09:35:05]--[src_cgi/login_cgi.c:66]--child1->valuestring = 闲
+[2025-11-01 09:35:05]--[src_cgi/login_cgi.c:309]--username = 闲, pwd = 123456
+[2025-11-01 09:35:05]--[src_cgi/login_cgi.c:101]--mysql_user = yue, mysql_pwd = 123456, mysql_db = yuncunchu
+[2025-11-01 09:35:05]--[src_cgi/login_cgi.c:161]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 09:35:05]--[src_cgi/login_cgi.c:185]--tmp = 闲538990370759
+[2025-11-01 09:35:05]--[src_cgi/login_cgi.c:201]--base64 = JqtkTZXlLHPuhphmfvkX2A==
+[2025-11-01 09:35:05]--[src_cgi/login_cgi.c:319]--Token generated successfully: f52cfd6e516c11f63f715ba0a98c3c34
+[2025-11-01 09:37:07]--[src_cgi/login_cgi.c:258]--Accepted a new connection.[2025-11-01 09:37:07]--[src_cgi/login_cgi.c:278]--Read 29 bytes successfully.
+[2025-11-01 09:37:07]--[src_cgi/login_cgi.c:279]--buf = {"user":"闲","pwd":"123456"}
+[2025-11-01 09:37:07]--[src_cgi/login_cgi.c:54]--child1->valuestring = 闲
+[2025-11-01 09:37:07]--[src_cgi/login_cgi.c:66]--child1->valuestring = 闲
+[2025-11-01 09:37:07]--[src_cgi/login_cgi.c:309]--username = 闲, pwd = 123456
+[2025-11-01 09:37:07]--[src_cgi/login_cgi.c:101]--mysql_user = yue, mysql_pwd = 123456, mysql_db = yuncunchu
+[2025-11-01 09:37:07]--[src_cgi/login_cgi.c:161]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 09:37:07]--[src_cgi/login_cgi.c:185]--tmp = 闲861364476427
+[2025-11-01 09:37:07]--[src_cgi/login_cgi.c:201]--base64 = pEwwpi0eHTclGEOEITCAtw==
+[2025-11-01 09:37:07]--[src_cgi/login_cgi.c:319]--Token generated successfully: 9f3f1beebb37e5f1a7c7e12d4ec7d376
+[2025-11-01 09:49:23]--[src_cgi/login_cgi.c:258]--Accepted a new connection.[2025-11-01 09:49:23]--[src_cgi/login_cgi.c:278]--Read 29 bytes successfully.
+[2025-11-01 09:49:23]--[src_cgi/login_cgi.c:279]--buf = {"user":"闲","pwd":"123456"}
+[2025-11-01 09:49:23]--[src_cgi/login_cgi.c:54]--child1->valuestring = 闲
+[2025-11-01 09:49:23]--[src_cgi/login_cgi.c:66]--child1->valuestring = 闲
+[2025-11-01 09:49:23]--[src_cgi/login_cgi.c:309]--username = 闲, pwd = 123456
+[2025-11-01 09:49:23]--[src_cgi/login_cgi.c:101]--mysql_user = yue, mysql_pwd = 123456, mysql_db = yuncunchu
+[2025-11-01 09:49:23]--[src_cgi/login_cgi.c:161]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 09:49:23]--[src_cgi/login_cgi.c:185]--tmp = 闲279699602942
+[2025-11-01 09:49:23]--[src_cgi/login_cgi.c:201]--base64 = MLMqgM4HfyXSMErmEkoDlQ==
+[2025-11-01 09:49:23]--[src_cgi/login_cgi.c:319]--Token generated successfully: e6aa1dfc5af099d1c2b55e137f6a1914
+[2025-11-01 10:29:01]--[src_cgi/login_cgi.c:258]--Accepted a new connection.[2025-11-01 10:29:01]--[src_cgi/login_cgi.c:278]--Read 29 bytes successfully.
+[2025-11-01 10:29:01]--[src_cgi/login_cgi.c:279]--buf = {"user":"闲","pwd":"123456"}
+[2025-11-01 10:29:01]--[src_cgi/login_cgi.c:54]--child1->valuestring = 闲
+[2025-11-01 10:29:01]--[src_cgi/login_cgi.c:66]--child1->valuestring = 闲
+[2025-11-01 10:29:01]--[src_cgi/login_cgi.c:309]--username = 闲, pwd = 123456
+[2025-11-01 10:29:01]--[src_cgi/login_cgi.c:101]--mysql_user = yue, mysql_pwd = 123456, mysql_db = yuncunchu
+[2025-11-01 10:29:01]--[src_cgi/login_cgi.c:161]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 10:29:01]--[src_cgi/login_cgi.c:185]--tmp = 闲40559911740
+[2025-11-01 10:29:01]--[src_cgi/login_cgi.c:201]--base64 = um14d/vkYDpO64XB/xWClg==
+[2025-11-01 10:29:01]--[src_cgi/login_cgi.c:319]--Token generated successfully: fd1d728daba266d0d1bdbfcb85b2243a
+[2025-11-01 10:29:55]--[src_cgi/login_cgi.c:258]--Accepted a new connection.[2025-11-01 10:29:55]--[src_cgi/login_cgi.c:278]--Read 29 bytes successfully.
+[2025-11-01 10:29:55]--[src_cgi/login_cgi.c:279]--buf = {"user":"闲","pwd":"123456"}
+[2025-11-01 10:29:55]--[src_cgi/login_cgi.c:54]--child1->valuestring = 闲
+[2025-11-01 10:29:55]--[src_cgi/login_cgi.c:66]--child1->valuestring = 闲
+[2025-11-01 10:29:55]--[src_cgi/login_cgi.c:309]--username = 闲, pwd = 123456
+[2025-11-01 10:29:55]--[src_cgi/login_cgi.c:101]--mysql_user = yue, mysql_pwd = 123456, mysql_db = yuncunchu
+[2025-11-01 10:29:55]--[src_cgi/login_cgi.c:161]--redis:[ip=127.0.0.1,port=6379]
+[2025-11-01 10:29:55]--[src_cgi/login_cgi.c:185]--tmp = 闲57647279857
+[2025-11-01 10:29:55]--[src_cgi/login_cgi.c:201]--base64 = y1h0/Q1ENzod6u8c9ACFiQ==
+[2025-11-01 10:29:55]--[src_cgi/login_cgi.c:319]--Token generated successfully: 9c5a056b2cefdeb2a86e44d39799d715

@@ -1,0 +1,12 @@
+[2025-10-31 08:51:31]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-10-31 09:20:43]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-10-31 09:25:44]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-10-31 09:29:33]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-10-31 14:59:00]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-10-31 15:01:25]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-10-31 15:10:19]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-10-31 15:29:02]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-10-31 15:30:47]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-10-31 15:33:03]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-10-31 15:38:59]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-10-31 16:08:38]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-10-31 16:09:09]--[src_cgi/reg_cgi.c:202]--Register CGI started.[2025-10-31 16:30:43]--[src_cgi/reg_cgi.c:228]--Read 164 bytes successfully.
+[2025-10-31 16:30:43]--[src_cgi/reg_cgi.c:229]--buf = {
+    "userName": "testuser_from_cli",
+    "nickName": "终端测试",
+    "firstPwd": "mypassword123",
+    "phone": "13800138000",
+    "email": "cli@example.com"
+}
+[2025-10-31 16:30:43]--[src_cgi/reg_cgi.c:127]--mysql_user = yue, mysql_pwd = 123456, mysql_db = yuncunchu
+[2025-10-31 16:30:43]--[src_cgi/reg_cgi.c:59]--child1->valuestring = testuser_from_cli
+[2025-10-31 16:30:43]--[src_cgi/reg_cgi.c:140]--user_name = testuser_from_cli, nick_name = 终端测试, pwd = mypassword123, tel = 13800138000, email = cli@example.com
+[2025-10-31 16:30:43]--[src_cgi/reg_cgi.c:141]--yue 123456 yuncunchu
